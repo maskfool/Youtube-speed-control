@@ -40,6 +40,10 @@ A lightweight Chrome extension that adds a transparent speed control overlay to 
 4. Click any speed button (0.5x, 0.75x, 1x, 1.25x, 1.5x, 1.75x, 2x) to change playback speed
 5. The active speed will be highlighted in red
 
+## Screenshot
+
+<img width="2940" height="1330" alt="image" src="https://github.com/user-attachments/assets/ffe84604-b3c5-4302-b21a-81ae0614462f" />
+
 ## Project Structure
 
 ```
@@ -76,6 +80,4 @@ The extension works by:
 - **Controls not appearing?** Make sure you're on a YouTube video page (not just youtube.com homepage)
 - **Not working after YouTube update?** YouTube may have changed their DOM structure - check browser console for errors
 
-## License
 
-MIT License - Feel free to use and modify as needed!
